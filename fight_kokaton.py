@@ -186,7 +186,6 @@ def main():
                 beams.append(beam)    
         screen.blit(bg_img, [0, 0])
         
-        
         for bomb in bombs:
             if bird.rct.colliderect(bomb.rct):
                 # ゲームオーバー時に，こうかとん画像を切り替え，1秒間表示させる
