@@ -115,6 +115,9 @@ class Score:
     打ち落とした爆弾の数を表示するスコアクラス
     """
     def __init__(self):
+        """
+        スコアSurfaceを生成する
+        """
         self.fonto = pg.font.Font(None, 50)
         self.score = 0
         self.img = self.fonto.render("Score" + str(self.score), 0, (0, 0, 255))
@@ -122,6 +125,10 @@ class Score:
         self.rct.center = (100, HEIGHT-50)
 
     def update(self, screen: pg.Surface):
+        """
+        スコアを更新して表示する
+        引数 screen：画面Surface
+        """
         self.img = self.fonto.render("Score" + str(self.score), 0, (0, 0, 255))
         screen.blit(self.img, self.rct)
 
